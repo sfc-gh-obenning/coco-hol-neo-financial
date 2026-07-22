@@ -1,0 +1,9 @@
+PRODUCT_ID,PRODUCT_NAME,PRODUCT_TYPE,ANNUAL_FEE,BASE_REWARD_RATE,LAUNCH_DATE,IS_ACTIVE
+P001,Neo Card,Credit Card,0.00,1.0,2020-06-15,TRUE
+P002,Neo Money,Savings Account,0.00,0.0,2020-06-15,TRUE
+P003,Neo Invest,Investment Account,0.00,0.0,2021-03-01,TRUE
+P004,Neo Secured,Secured Credit Card,0.00,1.0,2021-09-15,TRUE
+P005,Neo Business Card,Business Credit Card,0.00,1.5,2022-01-20,TRUE
+P006,Neo HISA,High Interest Savings,0.00,0.0,2022-06-01,TRUE
+P007,Neo Mortgage,Mortgage,0.00,0.0,2023-02-15,TRUE
+P008,Neo GIC,Guaranteed Investment,0.00,0.0,2023-05-10,TRUE

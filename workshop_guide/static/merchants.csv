@@ -1,0 +1,21 @@
+MERCHANT_ID,MERCHANT_NAME,CATEGORY,REWARD_RATE,CITY,IS_PARTNER
+M001,Loblaws,Groceries,2.0,Toronto,TRUE
+M002,Shoppers Drug Mart,Pharmacy,1.5,Toronto,TRUE
+M003,Tim Hortons,Food & Drink,3.0,Calgary,TRUE
+M004,Amazon Canada,Online Shopping,1.0,Vancouver,FALSE
+M005,Uber,Transportation,2.5,Toronto,TRUE
+M006,Netflix,Entertainment,1.0,Montreal,FALSE
+M007,Shell,Gas & Fuel,2.0,Calgary,TRUE
+M008,Hudson's Bay,Department Store,4.0,Toronto,TRUE
+M009,Spotify,Entertainment,1.0,Stockholm,FALSE
+M010,Skip The Dishes,Food & Drink,3.0,Winnipeg,TRUE
+M011,Canadian Tire,Home & Auto,1.5,Toronto,TRUE
+M012,Starbucks,Food & Drink,3.0,Vancouver,TRUE
+M013,Costco,Groceries,1.0,Ottawa,FALSE
+M014,Air Canada,Travel,5.0,Montreal,TRUE
+M015,Indigo,Books & Media,2.0,Toronto,TRUE
+M016,Petro-Canada,Gas & Fuel,2.0,Calgary,TRUE
+M017,DoorDash,Food & Drink,3.0,San Francisco,TRUE
+M018,Cineplex,Entertainment,2.5,Toronto,TRUE
+M019,Sephora,Shopping,4.0,Montreal,TRUE
+M020,WestJet,Travel,5.0,Calgary,TRUE

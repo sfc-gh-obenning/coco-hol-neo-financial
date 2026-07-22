@@ -1,0 +1,16 @@
+CUSTOMER_ID,CUSTOMER_NAME,SEGMENT,TIER,PROVINCE,SIGNUP_DATE,MONTHLY_SPEND_AVG,IS_ACTIVE
+C001,Aisha Patel,Young Professional,Platinum,ON,2021-03-15,4250.00,TRUE
+C002,Marcus Chen,Student,Standard,BC,2022-09-01,850.00,TRUE
+C003,Sophie Tremblay,Family,Gold,QC,2021-07-22,3100.00,TRUE
+C004,James Wilson,Small Business,Platinum,AB,2020-11-10,8900.00,TRUE
+C005,Priya Sharma,Young Professional,Gold,ON,2022-01-18,2750.00,TRUE
+C006,Tyler Morrison,Student,Standard,BC,2023-02-14,620.00,TRUE
+C007,Elena Volkov,Family,Gold,AB,2021-05-30,3400.00,TRUE
+C008,David Okafor,Small Business,Platinum,ON,2020-08-05,12300.00,TRUE
+C009,Hannah Lee,Young Professional,Standard,BC,2023-06-12,1800.00,TRUE
+C010,Roberto Martinez,Family,Standard,AB,2022-11-03,2200.00,TRUE
+C011,Chloe Bergeron,Student,Standard,QC,2023-09-15,550.00,TRUE
+C012,Nathan Wright,Small Business,Gold,ON,2021-04-20,6700.00,TRUE
+C013,Amara Johnson,Young Professional,Platinum,BC,2020-12-01,5100.00,TRUE
+C014,Kevin Nguyen,Family,Gold,AB,2022-03-28,2900.00,FALSE
+C015,Olivia Fraser,Young Professional,Standard,ON,2023-01-07,1950.00,TRUE
